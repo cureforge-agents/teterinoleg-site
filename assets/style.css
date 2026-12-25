@@ -37,3 +37,4 @@ th{color:var(--muted);font-weight:600}
 .site-footer{border-top:1px solid var(--line);background:var(--soft);padding:24px 0;font-size:.95rem}
 .small{color:var(--muted);font-size:.85rem}
 @media (max-width:700px){.hero{flex-direction:column}.portrait{width:160px;height:160px}h1{font-size:1.9rem}nav a{margin:0 12px 0 0}.site-header .wrap{flex-wrap:wrap;gap:6px 0}nav{display:flex;flex-wrap:wrap;gap:4px 0}}
+.lang{margin-left:18px;white-space:nowrap}.lang a{margin-left:6px;font-size:.85em;opacity:.7}.lang a[aria-current]{opacity:1;font-weight:700}
